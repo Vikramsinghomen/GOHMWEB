@@ -1,0 +1,85 @@
+/* ---------------------------------------------------------------
+   Hindi blog pages (/blog/*). Loaded only by the Hindi section, so
+   the rest of the site keeps Playfair + Inter.
+   --------------------------------------------------------------- */
+
+.sub-page .page-title,
+.sub-page .page-body h2,
+.sub-page .page-body h3,
+.hi-group h2 {
+    font-family: "Noto Serif Devanagari", "Playfair Display", Georgia, serif;
+}
+
+.sub-page .page-body,
+.sub-page .page-body p,
+.sub-page .page-body li,
+.sub-page .page-body .post-cta p,
+.sub-page .post-meta,
+.sub-page .breadcrumb,
+.hi-blog-intro,
+.blog-intro {
+    font-family: "Noto Sans Devanagari", "Inter", system-ui, sans-serif;
+}
+
+/* Devanagari needs a little more air than Latin */
+.sub-page .page-body p,
+.sub-page .page-body li,
+.hi-blog-intro,
+.blog-intro {
+    line-height: 1.95;
+}
+
+/* Deep links to #mulank, #zodiac, #katha must clear the fixed header */
+.sub-page h2[id],
+.sub-page .hi-group {
+    scroll-margin-top: 130px;
+}
+
+/* Hindi section on the main blog page */
+.hi-blog-block {
+    margin-top: 80px;
+}
+
+.hi-blog-title {
+    font-family: "Noto Serif Devanagari", "Playfair Display", Georgia, serif;
+    color: var(--love-pink);
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.hi-blog-block .blog-intro {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 34px;
+}
+
+.hi-blog-all {
+    text-align: center;
+    margin-top: 30px;
+    font-weight: 600;
+}
+
+.hi-blog-all a {
+    border-bottom: 2px solid var(--turquoise);
+    padding-bottom: 2px;
+}
+
+/* Hindi hub (/blog/) */
+.hi-group {
+    margin-top: 56px;
+}
+
+.hi-group h2 {
+    color: var(--love-pink);
+    font-size: 1.6rem;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.hi-blog-intro {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 28px;
+    color: var(--gray);
+}
