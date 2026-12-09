@@ -77,6 +77,23 @@
     margin-bottom: 6px;
 }
 
+/* Cards in the Hindi sections keep the site's card look, but use the
+   Devanagari faces instead of Playfair/Inter, which have no Hindi glyphs. */
+.hi-group .blog-card h3,
+.hi-blog-block .blog-card h3 {
+    font-family: "Noto Serif Devanagari", "Playfair Display", Georgia, serif;
+}
+
+.hi-group .blog-card p,
+.hi-blog-block .blog-card p,
+.hi-group .blog-card-tag,
+.hi-blog-block .blog-card-tag,
+.hi-group .blog-card .read-more,
+.hi-blog-block .blog-card .read-more,
+.hi-blog-block .blog-intro {
+    font-family: "Noto Sans Devanagari", "Inter", system-ui, sans-serif;
+}
+
 .hi-blog-intro {
     text-align: center;
     max-width: 720px;
