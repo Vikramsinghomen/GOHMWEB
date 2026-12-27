@@ -1,0 +1,21 @@
+/* Logo explainer figure — used on about.html (#our-logo) and
+   blog-greatohm-logo-meaning.html. Scoped to those pages only. */
+
+.logo-explainer-figure {
+    max-width: 280px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.logo-explainer-figure img {
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.logo-explainer-caption {
+    margin-top: 12px;
+    font-size: 0.95em;
+    line-height: 1.6;
+    color: var(--gray);
+}
