@@ -1095,7 +1095,19 @@ a:hover {
 .sister-site {
     grid-column: 1 / -1;
     text-align: center;
+    /* Keep clear of the fixed floating phone CTA (bottom-left, ~230px tall
+       plus its label) so the button is never covered on small screens. */
     margin-top: 18px;
+    padding-left: 240px;
+}
+
+/* The phone collapses to a static in-flow pill at <=640px (see phone-cta.css),
+   so the offset is only needed above that width. */
+@media (max-width: 640px) {
+    .sister-site {
+        padding-left: 0;
+        margin-top: 8px;
+    }
 }
 
 .sister-site-btn {
