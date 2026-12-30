@@ -1092,6 +1092,33 @@ a:hover {
     letter-spacing: 0.02em;
 }
 
+.sister-site {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: 18px;
+}
+
+.sister-site-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border: 1px solid rgba(20, 184, 166, 0.55);
+    border-radius: 999px;
+    color: #5eead4;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: all 0.25s ease;
+}
+
+.sister-site-btn:hover {
+    background: rgba(20, 184, 166, 0.14);
+    border-color: var(--turquoise-light);
+    color: #99f6e4;
+    transform: translateY(-1px);
+}
+
 /* ---------- Sub-pages (Privacy / Terms / About) ---------- */
 .sub-page {
     padding: 160px 0 90px;
