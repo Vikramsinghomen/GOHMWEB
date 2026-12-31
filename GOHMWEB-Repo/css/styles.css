@@ -1148,14 +1148,17 @@ a:hover {
     50% { box-shadow: 0 0 0 7px rgba(233, 30, 99, 0); }
 }
 
-/* Sits in the hero's top-right corner, below the fixed header band.
-   The hero must clip it (overflow hidden is already set on .hero). */
+/* Sits in the hero's top-LEFT corner, just below the fixed header band
+   (under the "GreatOhm — A product of…" logo strip). The ribbon element is
+   a direct child of <section.hero> (position:relative, overflow:hidden),
+   so it is pinned to the section corner at every viewport width instead
+   of floating over the centered container. */
 .mission-ribbon {
     position: absolute;
     top: 118px;
-    right: -74px;
+    left: -74px;
     z-index: 5;
-    transform: rotate(38deg);
+    transform: rotate(-38deg);
     transform-origin: center;
     pointer-events: none;
 }
@@ -1209,7 +1212,7 @@ a:hover {
 @media (max-width: 640px) {
     .mission-ribbon {
         top: 104px;
-        right: -58px;
+        left: -58px;
     }
 
     .mission-ribbon-link {
