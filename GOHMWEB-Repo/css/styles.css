@@ -1167,7 +1167,9 @@ a:hover {
     position: relative;
     display: block;
     overflow: hidden;
-    padding: 9px 84px;
+    /* Comfortable breathing room either side of the text so it never
+       sits tight against the clipped ends of the diagonal banner. */
+    padding: 10px 96px;
     background: linear-gradient(110deg, #e91e63, #f59e0b, #14b8a6, #8b5cf6, #e91e63);
     background-size: 300% 300%;
     color: #fff;
@@ -1216,8 +1218,8 @@ a:hover {
     }
 
     .mission-ribbon-link {
-        padding: 7px 62px;
-        font-size: 0.68rem;
+        padding: 8px 74px;
+        font-size: 0.7rem;
     }
 }
 
