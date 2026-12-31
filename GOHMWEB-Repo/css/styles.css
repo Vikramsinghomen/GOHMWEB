@@ -1131,6 +1131,77 @@ a:hover {
     transform: translateY(-1px);
 }
 
+/* ---------- Mission CTA (bursting gradient button) ---------- */
+@keyframes mission-gradient-shift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes mission-shine {
+    0% { transform: translateX(-150%) skewX(-20deg); }
+    100% { transform: translateX(250%) skewX(-20deg); }
+}
+
+@keyframes mission-burst {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(236, 72, 153, 0.55), 0 10px 30px rgba(236, 72, 153, 0.35); }
+    50% { box-shadow: 0 0 0 14px rgba(236, 72, 153, 0), 0 10px 30px rgba(236, 72, 153, 0.35); }
+}
+
+.mission-cta-home {
+    display: flex;
+    justify-content: center;
+    margin-top: 28px;
+}
+
+.mission-cta-btn {
+    position: relative;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 28px;
+    border-radius: 999px;
+    background: linear-gradient(110deg, #e91e63, #f59e0b, #14b8a6, #8b5cf6, #e91e63);
+    background-size: 300% 300%;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    animation:
+        mission-gradient-shift 6s ease infinite,
+        mission-burst 2.2s ease-in-out infinite;
+    transition: transform 0.25s ease;
+}
+
+.mission-cta-btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 45%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+    animation: mission-shine 2.8s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.mission-cta-btn:hover {
+    transform: scale(1.05);
+    color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mission-cta-btn,
+    .mission-cta-btn::after {
+        animation: none !important;
+    }
+}
+
+@media print {
+    .mission-cta-btn { display: none; }
+}
+
 /* ---------- Sub-pages (Privacy / Terms / About) ---------- */
 .sub-page {
     padding: 160px 0 90px;
