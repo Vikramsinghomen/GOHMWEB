@@ -1155,13 +1155,8 @@ a:hover {
    of floating over the centered container. */
 .mission-ribbon {
     position: absolute;
-    /* Shifted down-left along the ribbon's own diagonal (vs. a centred
-       placement) so the visible segment is balanced: the header clips
-       the top end and the viewport edge clips the bottom end, and a
-       centred ribbon would show a long tail before the text and almost
-       none after the arrow. */
-    top: 148px;
-    left: -112px;
+    top: 118px;
+    left: -74px;
     z-index: 5;
     transform: rotate(-38deg);
     transform-origin: center;
@@ -1172,9 +1167,9 @@ a:hover {
     position: relative;
     display: block;
     overflow: hidden;
-    /* Equal padding either side of the text; the visible balance comes
-       from the ribbon's position (see .mission-ribbon above). */
-    padding: 10px 84px;
+    /* Comfortable breathing room either side of the text so it never
+       sits tight against the clipped ends of the diagonal banner. */
+    padding: 10px 96px;
     background: linear-gradient(110deg, #e91e63, #f59e0b, #14b8a6, #8b5cf6, #e91e63);
     background-size: 300% 300%;
     color: #fff;
@@ -1218,12 +1213,12 @@ a:hover {
 /* phones: smaller ribbon, pulled in so it never covers the headline */
 @media (max-width: 640px) {
     .mission-ribbon {
-        top: 122px;
-        left: -80px;
+        top: 104px;
+        left: -58px;
     }
 
     .mission-ribbon-link {
-        padding: 8px 66px;
+        padding: 8px 74px;
         font-size: 0.7rem;
     }
 }
