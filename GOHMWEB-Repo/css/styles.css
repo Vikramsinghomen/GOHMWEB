@@ -1148,35 +1148,18 @@ a:hover {
     50% { box-shadow: 0 0 0 7px rgba(233, 30, 99, 0); }
 }
 
-/* Sits in the hero's top-LEFT corner, fully below the fixed header band
-   (under the "GreatOhm — A product of…" logo strip) so the whole text —
-   heart to arrow — is always visible, never clipped by the header.
-   The ribbon element is a direct child of <section.hero>
-   (position:relative, overflow:hidden), so it is pinned to the section
-   corner at every viewport width instead of floating over the container.
-   top:184px puts the ribbon's upper tip just clear of the ~76px header. */
+/* Sits in the hero's top-LEFT corner, just below the fixed header band
+   (under the "GreatOhm — A product of…" logo strip). The ribbon element is
+   a direct child of <section.hero> (position:relative, overflow:hidden),
+   so it is pinned to the section corner at every viewport width instead
+   of floating over the centered container. */
 .mission-ribbon {
     position: absolute;
-    top: 184px;
-    left: -84px;
+    top: 118px;
+    left: -74px;
     z-index: 5;
     transform: rotate(-38deg);
     transform-origin: center;
-    pointer-events: none;
-    filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.18));
-}
-
-/* Folded end: a small darker triangle tucked under the ribbon's upper
-   tip, so the banner looks wrapped into the corner instead of cut off. */
-.mission-ribbon::after {
-    content: "";
-    position: absolute;
-    right: 22px;
-    top: 100%;
-    width: 17px;
-    height: 13px;
-    background: #7a0c2e;
-    clip-path: polygon(0 0, 100% 0, 100% 100%);
     pointer-events: none;
 }
 
@@ -1184,10 +1167,8 @@ a:hover {
     position: relative;
     display: block;
     overflow: hidden;
-    padding: 9px 76px;
-    /* Deep saturated stops only — the old amber/olive phase washed the
-       white text out. Every phase now keeps strong contrast. */
-    background: linear-gradient(110deg, #c2185b, #b45309, #0f766e, #6d28d9, #c2185b);
+    padding: 9px 84px;
+    background: linear-gradient(110deg, #e91e63, #f59e0b, #14b8a6, #8b5cf6, #e91e63);
     background-size: 300% 300%;
     color: #fff;
     font-family: var(--sans);
@@ -1230,12 +1211,12 @@ a:hover {
 /* phones: smaller ribbon, pulled in so it never covers the headline */
 @media (max-width: 640px) {
     .mission-ribbon {
-        top: 168px;
-        left: -66px;
+        top: 104px;
+        left: -58px;
     }
 
     .mission-ribbon-link {
-        padding: 7px 58px;
+        padding: 7px 62px;
         font-size: 0.68rem;
     }
 }
